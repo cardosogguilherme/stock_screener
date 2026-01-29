@@ -1,0 +1,26 @@
+#Banks
+ANZ.AX
+ANZ.NZ
+WBC.AX
+BOQ.AX
+NAB.AX
+CBA.AX
+WBC.NZ
+BEN.AX
+JDO.AX
+#Insurance
+QBE.AX
+IAG.AX
+NHF.AX
+SUN.AX
+MPL.AX
+#Utilities
+DRR.AX
+KCN.AX
+ORE.AX
+SMR.AX
+YAL.AX
+PRU.AX
+#Other investments?
+RPL.AX
+GQG.AX
